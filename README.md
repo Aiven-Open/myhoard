@@ -5,6 +5,8 @@ The backup data can be stored in any of the supported cloud object storages.
 It is functionally similar to [pghoard](https://github.com/aiven/pghoard)
 backup daemon for PostgreSQL.
 
+**This project is now in read-only mode and will not receive further updates.**
+
 # Features
 
 - Automatic periodic full backup
